@@ -6,8 +6,9 @@ package badgerstorage
 import (
 	"bytes"
 	"fmt"
+
 	"github.com/caddyserver/certmagic"
-	"github.com/dgraph-io/badger/v2"
+	"github.com/dgraph-io/badger/v4"
 	"oya.to/namedlocker"
 )
 

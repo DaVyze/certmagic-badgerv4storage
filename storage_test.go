@@ -2,11 +2,12 @@ package badgerstorage
 
 import (
 	"fmt"
-	"github.com/caddyserver/certmagic"
-	"github.com/dgraph-io/badger/v2"
-	tests "github.com/oyato/certmagic-storage-tests"
 	"log"
 	"testing"
+
+	"github.com/caddyserver/certmagic"
+	"github.com/dgraph-io/badger/v4"
+	tests "github.com/oyato/certmagic-storage-tests"
 )
 
 func Example() {
